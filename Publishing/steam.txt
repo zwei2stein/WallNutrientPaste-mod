@@ -1,0 +1,34 @@
+[h1]Wall Nutrient Paste Dripper[/h1]
+
+[h2]Features[/h2]
+
+This mod is addon to [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763]Vanilla Nutrient Paste Expanded[/url] mod, adding wall-mounted nutrient paste dripper.
+
+[list]
+    [*][b]Wall Nutrient Paste Dripper[/b] - wall mounter version of [b]Nutrient Paste Dripper[/b]
+    [*]It requires higher construction skill (10) and a bit more materials.
+[/list]
+
+Why? Because space can be premium.
+
+[hr][/hr]
+
+[img=https://i.imgur.com/4tNdbpq.png]
+
+[hr][/hr]
+
+[h2]Mod compatibility[/h2]
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763]Vanilla Nutrient Paste Expanded[/url] - duh, this is an addon/patch for that mod.
+
+[hr][/hr]
+
+[url=https://github.com/zwei2stein/WallNutrientPaste-mod/]Source Code[/url]
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3651274426]My Other Mods[/url]
+
+[hr][/hr]
+
+[h2]Thanks[/h2]
+
+Many thanks to the RimWorld Modding Discord community for their help.

@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+
+        <DebugType>embedded</DebugType>
+        <GenerateDependencyFile>false</GenerateDependencyFile>
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+        <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+        <OutputPath>../../../Mod/1.7/Assemblies</OutputPath>
+        <AssemblyVersion>0.1.0</AssemblyVersion>
+        <FileVersion>0.1.0</FileVersion>
+    </PropertyGroup>
+
+    <!-- Override on the command line or in Directory.Build.props if Steam lives elsewhere. -->
+    <PropertyGroup>
+        <SteamAppsDir Condition="'$(SteamAppsDir)' == ''">C:\Program Files (x86)\Steam\steamapps</SteamAppsDir>
+        <RimWorldDir Condition="'$(RimWorldDir)' == ''">$(SteamAppsDir)\common\RimWorld</RimWorldDir>
+        <WorkshopDir Condition="'$(WorkshopDir)' == ''">$(SteamAppsDir)\workshop\content\294100</WorkshopDir>
+        <!-- Vanilla Nutrient Paste Expanded (loads its 1.6 folder on 1.7) -->
+        <VNPEDir Condition="'$(VNPEDir)' == ''">$(WorkshopDir)\2920385763</VNPEDir>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Reference Include="Assembly-CSharp">
+            <HintPath>$(RimWorldDir)\Assembly-CSharp.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="UnityStubs">
+            <HintPath>$(RimWorldDir)\UnityStubs.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="Waylith">
+            <HintPath>$(RimWorldDir)\Waylith.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="VNPE">
+            <HintPath>$(VNPEDir)\1.6\Assemblies\VNPE.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+    </ItemGroup>
+
+</Project>

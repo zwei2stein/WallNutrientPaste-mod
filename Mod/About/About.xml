@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Wall Nutrient Paste Dripper</name>
+    <author>zwei2stein</author>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <packageId>zwei2stein.WallNutrientPaste</packageId>
+    <url>https://github.com/zwei2stein/WallNutrientPaste-mod</url>
+    <description>Adds a wall-mounted nutrient paste dripper for Vanilla Nutrient Paste Expanded.</description>
+    <modVersion>0.1.0</modVersion>
+    <modDependencies>
+        <li>
+            <packageId>VanillaExpanded.VNutrientE</packageId>
+            <displayName>Vanilla Nutrient Paste Expanded</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>VanillaExpanded.VNutrientE</li>
+    </loadAfter>
+</ModMetaData>

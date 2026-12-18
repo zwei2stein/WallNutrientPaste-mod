@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    
+    <ThingDef ParentName="BuildingBase">
+        <defName>WNP_WallNutrientPasteDripper</defName>
+        <label>wall nutrient paste dripper</label>
+        <description>A bedside device that feeds a person lying in bed whenever they are hungry, provided that nutrient paste dripper is connected to a nutrient paste vat. It must be placed directly adjacent to and facing the head of the bed. Placing more than one nutrient paste dripper near the same bed has no effect.\n\nThis building is wall-mounted.
+        </description>
+        <thingClass>VNPE.Building_Dripper</thingClass>
+        <graphicData>
+            <texPath>Things/Building/WNP_WallNutrientPasteDripper/WNP_WallNutrientPasteDripper</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+            <color>(232,255,191)</color>
+            <drawSize>(1,1)</drawSize>
+            <drawRotated>false</drawRotated>
+            <drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
+            <drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
+            <drawOffsetEast>(0.8,0,0)</drawOffsetEast>
+            <drawOffsetWest>(-0.8,0,0)</drawOffsetWest>
+            <damageData>
+                <enabled>false</enabled>
+            </damageData>
+        </graphicData>
+        <altitudeLayer>BuildingOnTop</altitudeLayer>
+        <passability>Standable</passability>
+        <pathCost>0</pathCost>
+        <fillPercent>0</fillPercent>
+        <terrainAffordanceNeeded IsNull="True"/>
+        <size>(1,1)</size>
+        <rotatable>true</rotatable>
+        <defaultPlacingRot>North</defaultPlacingRot>
+        <researchPrerequisites>
+            <li>NutrientPaste</li>
+        </researchPrerequisites>
+        <statBases>
+            <MaxHitPoints>100</MaxHitPoints>
+            <WorkToBuild>6000</WorkToBuild>
+            <Mass>20</Mass>
+            <Flammability>0.7</Flammability>
+        </statBases>
+        <costList>
+            <Steel>50</Steel>
+            <Plasteel>50</Plasteel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+        </costList>
+        <building>
+            <isEdifice>false</isEdifice>
+            <isAttachment>true</isAttachment>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+        </building>
+        <designationCategory>VCHE_PipeNetworks</designationCategory>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsMisc</li>
+        </thingCategories>
+        <comps>
+            <li Class="CompProperties_Facility">
+                <maxSimultaneous>2</maxSimultaneous>
+                <maxDistance>0.9</maxDistance>
+                <mustBePlacedAdjacentCardinalToAndFacingBedHead>true</mustBePlacedAdjacentCardinalToAndFacingBedHead>
+            </li>
+            <li Class="PipeSystem.CompProperties_Resource">
+                <pipeNet>VNPE_NutrientPasteNet</pipeNet>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>50</basePowerConsumption>
+            </li>
+        </comps>
+        <placeWorkers>
+            <li>Placeworker_AttachedToWall</li>
+            <li>PlaceWorker_ShowFacilitiesConnections</li>
+        </placeWorkers>
+        <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+        <uiIconScale>0.85</uiIconScale>
+        <tickerType>Rare</tickerType>
+    </ThingDef>
+
+</Defs>
