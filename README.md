@@ -21,7 +21,7 @@ Steam workshop link: <https://steamcommunity.com/sharedfiles/filedetails/?id=TOD
 [Steam blurb text is in this repo](/Publishing/steam.txt)
 
 ![](/Publishing/01_basics.png)
-
+![](/Publishing/02_basics.png)
 
 ## License
 
