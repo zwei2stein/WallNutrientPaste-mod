@@ -2,14 +2,14 @@
 
 [h2]Features[/h2]
 
-This mod is addon to [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763]Vanilla Nutrient Paste Expanded[/url] mod, adding wall-mounted nutrient paste dripper.
+This mod is an add-on for [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763]Vanilla Nutrient Paste Expanded[/url], adding a wall-mounted nutrient paste dripper.
 
 [list]
-    [*][b]Wall Nutrient Paste Dripper[/b] - wall mounter version of [b]Nutrient Paste Dripper[/b]
-    [*]It requires higher construction skill (10) and a bit more materials.
+    [*][b]Wall Nutrient Paste Dripper[/b] - wall-mounted version of the [b]Nutrient Paste Dripper[/b]
+    [*]It requires a higher Construction skill (10 instead of 8) and 25 extra plasteel.
 [/list]
 
-Why? Because space can be premium.
+Why? Because space can be at a premium.
 
 [hr][/hr]
 
