@@ -28,6 +28,10 @@
             <HintPath>$(RimWorldDir)\Assembly-CSharp.dll</HintPath>
             <Private>False</Private>
         </Reference>
+        <Reference Include="PipeSystem">
+          <HintPath>..\..\..\..\..\..\..\..\..\Program Files (x86)\Steam\steamapps\workshop\content\294100\2023507013\1.7\Assemblies\PipeSystem.dll</HintPath>
+          <Private>False</Private>
+        </Reference>
         <Reference Include="UnityStubs">
             <HintPath>$(RimWorldDir)\UnityStubs.dll</HintPath>
             <Private>False</Private>
