@@ -4,7 +4,7 @@ Add-on for [Vanilla Nutrient Paste Expanded](https://steamcommunity.com/sharedfi
 
 ![](/Mod/About/Preview.png)
 
-Steam workshop link: <https://steamcommunity.com/sharedfiles/filedetails/?id=TODO>
+Steam workshop link: <https://steamcommunity.com/sharedfiles/filedetails/?id=3858725860>
 
 ## Quick about
 
@@ -29,7 +29,7 @@ All original artwork included is Copyright © 2026 Petr Prokop, and distributed 
 
 The full license text can be found here: http://creativecommons.org/licenses/by-sa/4.0/
 
-All other parts of the mod are Copyright © 2025 Petr Prokop, and distributed under the Free Software Foundation GNU General Public License 3.0.
+All other parts of the mod are Copyright © 2026 Petr Prokop, and distributed under the Free Software Foundation GNU General Public License 3.0.
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
