@@ -14,7 +14,7 @@ Steam workshop link: <https://steamcommunity.com/sharedfiles/filedetails/?id=TOD
 
 [Infographics as separate page](/Publishing/features.html)
 
-![](/Publishing/features/features_01_generic.png)
+![](/Publishing/features/features_01.png)
 
 ### Steam mod page info
 

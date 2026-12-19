@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wall Nutrient Paste Dripper - Features</title>
+    <style>
+        :root {
+            /* Vanilla Nutrient Paste Expanded palette: pipe greys, paste greens. */
+            --vnpe-bg-darker: #262822;
+            --vnpe-bg-panel: #3c3c3a;
+            --vnpe-green: #667543;
+            --vnpe-green-dark: #495134;
+            --vnpe-paste-light: #e8ffbf;
+            --vnpe-text: #e6e6e6;
+            --vnpe-text-muted: #bbbaba;
+            --vnpe-text-bright: #ffffff;
+            --spacing-xs: 4px;
+            --spacing-sm: 8px;
+            --spacing-md: 16px;
+            --spacing-lg: 24px;
+            --radius-sm: 4px;
+            --radius-md: 8px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--vnpe-bg-darker);
+            color: var(--vnpe-text);
+            line-height: 1.6;
+            font-size: 1.3em;
+            padding: var(--spacing-lg);
+        }
+
+        .feature-table {
+            width: 950px;
+            border-collapse: separate;
+            border-spacing: 0;
+            background: var(--vnpe-bg-panel);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            border: 1px solid var(--vnpe-green);
+            margin-bottom: 1em;
+            margin-top: 1em;
+        }
+
+        .feature-table tr { border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .feature-table tr:last-child { border-bottom: none; }
+        .feature-table tr:nth-child(even) { background: rgba(255,255,255,0.02); }
+
+        .feature-table th {
+            padding: var(--spacing-md) var(--spacing-lg);
+            text-align: left;
+            font-size: 0.9em;
+            color: var(--vnpe-paste-light);
+            font-weight: 600;
+            background: var(--vnpe-green-dark);
+            border-bottom: 2px solid var(--vnpe-green);
+        }
+
+        .cell-graphic {
+            width: 140px;
+            padding: var(--spacing-md);
+            text-align: center;
+            vertical-align: middle;
+            background: rgba(0,0,0,0.1);
+        }
+
+        .cell-graphic img {
+            max-width: 120px;
+            max-height: 120px;
+            object-fit: contain;
+            filter: drop-shadow(0 0 8px rgba(0,0,0,0.5));
+        }
+
+        .cell-description {
+            padding: var(--spacing-md) var(--spacing-lg);
+            vertical-align: middle;
+            width: 50%;
+        }
+
+        .cell-description h3 {
+            font-size: 1.1em;
+            color: var(--vnpe-text-bright);
+            margin-bottom: var(--spacing-xs);
+            font-weight: 600;
+        }
+
+        .cell-description p {
+            font-size: 0.9em;
+            color: var(--vnpe-text-muted);
+            line-height: 1.5;
+        }
+
+        .cell-cost {
+            width: 40%;
+            padding: var(--spacing-md) var(--spacing-lg);
+            vertical-align: middle;
+        }
+
+        .cost-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .cost-table td {
+            padding: 2px 4px;
+            text-align: center;
+            font-size: 0.85em;
+        }
+
+        .cost-table .amount {
+            color: var(--vnpe-text-bright);
+            font-weight: 600;
+            width: 25%;
+        }
+
+        .cost-table .material {
+            color: var(--vnpe-text);
+            text-align: left;
+            width: 50%;
+        }
+
+        .cost-table .icon {
+            width: 25%;
+        }
+
+        .cost-table .icon img {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+        }
+
+        .cost-skill {
+            margin-top: var(--spacing-xs);
+            font-size: 0.85em;
+            color: var(--vnpe-text-muted);
+            font-style: italic;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 2px 8px;
+            margin: 2px 0;
+            border-radius: var(--radius-sm);
+            font-size: 0.75em;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .tag-research {
+            background: var(--vnpe-bg-darker);
+            border: 1px solid var(--vnpe-green);
+            color: var(--vnpe-text);
+        }
+
+    </style>
+</head>
+<body>
+<table class="feature-table">
+    <thead>
+    <tr>
+        <th></th>
+        <th>Description</th>
+        <th>Cost</th>
+    </tr>
+    </thead>
+    <tbody>
+    <!-- WALL NUTRIENT PASTE DRIPPER -->
+    <tr>
+        <td class="cell-graphic">
+            <img src="../Mod/1.7/Textures/Things/Building/WNP_WallNutrientPasteDripper/WNP_WallNutrientPasteDripper_north.png" alt="Wall nutrient paste dripper">
+        </td>
+        <td class="cell-description">
+            <h3>Wall Nutrient Paste Dripper</h3>
+            <p>A wall-mounted version of the <strong>Nutrient Paste Dripper</strong>. It must be mounted on a wall directly above or next to the head of a bed.</p>
+        </td>
+        <td class="cell-cost">
+            <table class="cost-table">
+                <tr><td class="amount">50</td><td class="material">Steel</td><td class="icon"><img src="textures/Steel_c.png" alt="Steel"></td></tr>
+                <tr><td class="amount">25</td><td class="material">Plasteel</td><td class="icon"><img src="textures/Plasteel_c.png" alt="Plasteel"></td></tr>
+                <tr><td class="amount">1</td><td class="material">Component</td><td class="icon"><img src="textures/Component.png" alt="Component"></td></tr>
+            </table>
+            <span class="cost-skill">10 Construction</span>
+            <div><span class="tag tag-research">Research: Nutrient paste</span></div>
+        </td>
+    </tr>
+
+    </tbody>
+</table>
+</body>
+</html>
