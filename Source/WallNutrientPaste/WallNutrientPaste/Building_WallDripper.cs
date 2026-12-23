@@ -1,4 +1,3 @@
-using PipeSystem;
 using RimWorld;
 using Verse;
 
@@ -87,7 +86,7 @@ namespace WallNutrientPaste
         }
 
         //VNPERP compat
-        private static Thing MakeMeal(ThingDef mealDef, PipeNet net)
+        private static Thing MakeMeal(ThingDef mealDef, PipeSystem.PipeNet net)
         {
             var meal = ThingMaker.MakeThing(mealDef);
             if (meal.TryGetComp<CompIngredients>() is not { } ingredients)

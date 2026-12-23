@@ -1,7 +1,6 @@
 using System.Runtime.CompilerServices;
 using RimWorld;
 using Verse;
-using VNPE;
 
 namespace WallNutrientPaste
 {
@@ -21,7 +20,7 @@ namespace WallNutrientPaste
             foreach (var def in DefDatabase<ThingDef>.AllDefsListForReading)
             {
                 var linkables = def.GetCompProperties<CompProperties_AffectedByFacilities>()?.linkableFacilities;
-                if (linkables == null || !linkables.Contains(VThingDefOf.VNPE_NutrientPasteDripper))
+                if (linkables == null || !linkables.Contains(VNPE.VThingDefOf.VNPE_NutrientPasteDripper))
                     continue;
                 foreach (var wallDripper in wallDrippers)
                     linkables.AddDistinct(wallDripper);
