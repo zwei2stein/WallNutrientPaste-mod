@@ -3,5 +3,8 @@
     <v1.7>
         <li>/</li>
         <li>1.7</li>
+
+        <li IfModActive="MrHydralisk.VNPEReimaginedProgression">1.7/Compatibility/MrHydralisk.VNPEReimaginedProgression</li>
+        
     </v1.7>
 </loadFolders>

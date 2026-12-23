@@ -8,7 +8,7 @@
     <packageId>zwei2stein.WallNutrientPaste</packageId>
     <url>https://github.com/zwei2stein/WallNutrientPaste-mod</url>
     <description>Adds a wall-mounted nutrient paste dripper for Vanilla Nutrient Paste Expanded.</description>
-    <modVersion>1.0.0</modVersion>
+    <modVersion>1.1.0</modVersion>
     <modDependencies>
         <li>
             <packageId>VanillaExpanded.VNutrientE</packageId>
@@ -18,5 +18,6 @@
     </modDependencies>
     <loadAfter>
         <li>VanillaExpanded.VNutrientE</li>
+        <li>MrHydralisk.VNPEReimaginedProgression</li>
     </loadAfter>
 </ModMetaData>

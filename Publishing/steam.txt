@@ -19,7 +19,10 @@ Why? Because space can be at a premium.
 
 [h2]Mod compatibility[/h2]
 
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763]Vanilla Nutrient Paste Expanded[/url] - duh, this is an addon/patch for that mod.
+[list]
+    [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2920385763]Vanilla Nutrient Paste Expanded[/url] - duh, this is an addon/patch for that mod.
+    [*]Vanilla Nutrient Paste Expanded: Reimagined Progression
+[/list]
 
 [hr][/hr]
 

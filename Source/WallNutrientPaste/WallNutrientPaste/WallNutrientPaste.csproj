@@ -10,8 +10,8 @@
         <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
         <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
         <OutputPath>../../../Mod/1.7/Assemblies</OutputPath>
-        <AssemblyVersion>1.0.0</AssemblyVersion>
-        <FileVersion>1.0.0</FileVersion>
+        <AssemblyVersion>1.1.0</AssemblyVersion>
+        <FileVersion>1.1.0</FileVersion>
     </PropertyGroup>
 
     <!-- Override on the command line or in Directory.Build.props if Steam lives elsewhere. -->
@@ -19,6 +19,8 @@
         <SteamAppsDir Condition="'$(SteamAppsDir)' == ''">C:\Program Files (x86)\Steam\steamapps</SteamAppsDir>
         <RimWorldDir Condition="'$(RimWorldDir)' == ''">$(SteamAppsDir)\common\RimWorld</RimWorldDir>
         <WorkshopDir Condition="'$(WorkshopDir)' == ''">$(SteamAppsDir)\workshop\content\294100</WorkshopDir>
+        <!-- Vanilla Expanded Framework (PipeSystem) -->
+        <VEFDir Condition="'$(VEFDir)' == ''">$(WorkshopDir)\2023507013</VEFDir>
         <!-- Vanilla Nutrient Paste Expanded (loads its 1.6 folder on 1.7) -->
         <VNPEDir Condition="'$(VNPEDir)' == ''">$(WorkshopDir)\2920385763</VNPEDir>
     </PropertyGroup>
@@ -34,6 +36,10 @@
         </Reference>
         <Reference Include="Waylith">
             <HintPath>$(RimWorldDir)\Waylith.dll</HintPath>
+            <Private>False</Private>
+        </Reference>
+        <Reference Include="PipeSystem">
+            <HintPath>$(VEFDir)\1.7\Assemblies\PipeSystem.dll</HintPath>
             <Private>False</Private>
         </Reference>
         <Reference Include="VNPE">
